@@ -21,7 +21,7 @@ The approach leverages the sub-Riemannian geometry associated with a Cartan deco
 
 ## Files
 
-- `kp_qnn_su3_example.py`: Python script that performs optimization.
+- `K_P_QNNs.ipynb`: Jupyter notebook that performs optimization.
 - `README.md`: This file.
 
 ## Installation
